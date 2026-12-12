@@ -130,6 +130,7 @@ in
       typst
       unrar
       unstable.fetch
+      unstable.luciole
       unstable.noctalia
       unstable.noctalia-greeter
       unstable.opencode

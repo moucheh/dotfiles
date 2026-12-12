@@ -1,5 +1,5 @@
 [bar.default]
-background_opacity = 0.64999998547136784
+background_opacity = 0.6499999854713678
 center = [ "clock", "notifications", "privacy" ]
 end = [ "tray", "network", "bluetooth", "volume", "battery" ]
 margin_edge = 0
@@ -140,16 +140,16 @@ widget_order = [
     type = "sysmon"
 
         [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
-        background_opacity = 0.80000000000000004
+        background_opacity = 0.8
         display = "gauge"
         gauge_layout = "vertical"
         stat = "cpu_temp"
         stat2 = "cpu_temp"
 
     [desktop_widgets.widget.desktop-widget-0000000000000006]
-    box_height = 312.0
+    box_height = 296.0
     box_width = 344.0
-    cx = 1748.0
+    cx = 1712.0
     cy = 376.0
     output = "eDP-1"
     placement_height = 1080.0
@@ -181,7 +181,7 @@ widget_order = [
 [dock]
 active_monitor_only = true
 auto_hide = true
-background_opacity = 0.64999998547136784
+background_opacity = 0.6499999854713678
 enabled = true
 item_spacing = 8
 launcher_position = "end"
@@ -269,6 +269,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -323,6 +324,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -436,12 +438,12 @@ enabled = true
 temperature_night = 4500
 
 [notification]
-background_opacity = 0.64999998547136784
+background_opacity = 0.6499999854713678
 history_retention_hours = 1
 layer = "overlay"
 
 [osd]
-background_opacity = 0.59999998658895493
+background_opacity = 0.5999999865889549
 
 [plugin_settings."local/screen-dimmer"]
 opacity = 0.5
@@ -455,12 +457,10 @@ enabled = [ "noctalia/screen_recorder", "noctalia/timer", "noctalia/translator",
 
     [[plugins.source]]
     kind = "git"
-    location = "https://github.com/noctalia-dev/official-plugins"
     name = "official"
 
     [[plugins.source]]
     kind = "git"
-    location = "https://github.com/noctalia-dev/community-plugins"
     name = "community"
 
     [[plugins.source]]

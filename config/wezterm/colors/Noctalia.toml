@@ -5,19 +5,19 @@ ansi = [
     "#9ecafb",
     "#b8c8dd",
     "#e8b6ee",
-    "#9ecafb",
-    "#b8c8dd",
-    "#e2e2e6",
+    "#b6c3ff",
+    "#ccc2de",
+    "#c2c7cf",
 ]
 background = "#111416"
 brights = [
     "#8c9199",
-    "#ffb4ab",
-    "#9ecafb",
-    "#b8c8dd",
-    "#e8b6ee",
-    "#9ecafb",
-    "#b8c8dd",
+    "#ffcbc5",
+    "#bbdaff",
+    "#ded2fa",
+    "#f9c7ff",
+    "#fec7e1",
+    "#b1e0e3",
     "#e2e2e6",
 ]
 compose_cursor = "#e2e2e6"
